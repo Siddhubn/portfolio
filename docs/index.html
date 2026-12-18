@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — One-page personal site</title>
+  <meta name="description" content="Portfolio is Siddharth B N's single HTML page: ten project links, an event photo gallery, short write-ups, certifications, a resume PDF, and a contact form.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://siddhubn.github.io/portfolio/">
+  <meta property="og:title" content="Portfolio">
+  <meta property="og:description" content="Portfolio is Siddharth B N's single HTML page: ten project links, an event photo gallery, short write-ups, certifications, a resume PDF, and a contact form.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddhubn.github.io/portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#content">Portfolio</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#used">Where it's used</a></li>
+          <li><a href="#run">Run locally</a></li>
+          <li><a href="#stack">Tech stack</a></li>
+          <li><a href="#future">Future scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="content">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">HTML · CSS · JavaScript</p>
+          <h1 id="content" tabindex="-1">Portfolio</h1>
+          <p class="tagline">One HTML page for projects, event photos, short write-ups, and a contact form.</p>
+          <ul class="badges" aria-label="Technologies">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Typed.js</li>
+            <li>Formspree</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-github" href="https://github.com/Siddhubn/portfolio">View on GitHub</a>
+            <a class="btn btn-live" href="app/">Live Preview</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <svg class="mark" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <rect x="34" y="22" width="92" height="116" stroke="#ffffff" stroke-width="3"/>
+            <path d="M34 48h92" stroke="#e10600" stroke-width="3"/>
+            <rect x="48" y="62" width="28" height="28" stroke="#ffffff" stroke-width="3"/>
+            <path d="M86 70h26M86 82h26M48 104h64M48 116h42" stroke="#e10600" stroke-width="3"/>
+          </svg>
+          <dl class="aside-facts">
+            <div>
+              <dt>Page</dt>
+              <dd>one index.html file</dd>
+            </div>
+            <div>
+              <dt>Projects</dt>
+              <dd>10 cards, each a GitHub link</dd>
+            </div>
+            <div>
+              <dt>Gallery</dt>
+              <dd>31 event photos</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="what-heading">What it is</h2>
+        </div>
+        <div class="prose">
+          <p>Portfolio is Siddharth B N's personal site. The page, the stylesheet, the images, the audio, and the resume PDFs are static files in this repository. There is no build step and no application server.</p>
+          <p>This showcase is <code>docs/index.html</code>. Live Preview opens <code>app/</code>, which is a copy of the original page at <code>docs/app/index.html</code>. The files at the repository root are unchanged, so opening the root <code>index.html</code> still shows the same portfolio.</p>
+          <p>The page introduces Siddharth, runs a typed line with Typed.js, and offers a resume download. Further down are skills, project cards, an about block, certifications, short write-ups, and a contact form. A small terminal panel scrolls to those sections.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Intro and resume</h3>
+            <p>The hero names Siddharth B N and types rotating lines into <code>#typed</code>. The resume button downloads <code>resume/nan_resume_2__compact_.pdf</code> as <code>Siddharth_Resume.pdf</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Photo gallery</h3>
+            <p><code>#gallery</code> holds 31 slides of meetup and college photos from <code>imgs/</code>. Previous and next controls call <code>moveSlide</code>. <code>showSlides</code> advances on a 5 second timer.</p>
+          </article>
+          <article class="card">
+            <h3>Project cards</h3>
+            <p>Ten cards in <code>#projects</code>. A click calls <code>openGitHub</code> and opens that card's repository in a new tab. The titles and URLs are written in the markup.</p>
+          </article>
+          <article class="card">
+            <h3>Terminal</h3>
+            <p>The <code>&gt;_</code> button shows a draggable panel. <code>help</code> lists <code>ls</code>, <code>exp</code>, <code>certs</code>, <code>blog</code>, <code>whoami</code>, <code>clear</code>, and <code>exit</code>. The first five scroll to a section.</p>
+          </article>
+          <article class="card">
+            <h3>Theme, cursor, sound</h3>
+            <p><code>toggleTheme</code> adds <code>light-mode</code> on the body. A custom cursor follows the pointer. Button clicks play <code>music/button.mp3</code>. The music button loops <code>music/background.mp3</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Contact form</h3>
+            <p>The form in <code>#contact</code> is <code>method="POST"</code> to <code>https://formspree.io/f/mkgjvvog</code>. The fields are name, email, and message. A line under the form rotates four sample messages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="used" aria-labelledby="used-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="used-heading">Where it's used</h2>
+        </div>
+        <div class="prose">
+          <p>This is Siddharth's own site. The repository homepage is <code>https://siddhubn.github.io/portfolio/</code>, and the README links that URL. GitHub Pages for this repo currently builds from branch <code>main</code>, folder <code>/</code>, which is the root <code>index.html</code>. The copy under <code>docs/app/</code> is what Live Preview opens once Pages uses the <code>/docs</code> folder.</p>
+        </div>
+        <div class="split-grid">
+          <article class="card">
+            <h3>Other repositories</h3>
+            <p>Each project card leaves this site and opens a Siddhubn repository: Titanic-Dataset-Analysis, DSA-TakeUForward, CTF-G1, PARKit, Snap-S-P-A-C-E, CyberBOT, Membership-Management-using-File-Handling-Python, QR-Gen, TedxAtriaIT-v1.0, and Simple-Blog-Platform.</p>
+          </article>
+          <article class="card">
+            <h3>A resume file</h3>
+            <p>The download link points at one PDF in <code>resume/</code>. Two other PDFs in that folder, and <code>Resume 4.pdf</code> at the repo root, are not linked from the page.</p>
+          </article>
+          <article class="card">
+            <h3>A contact inbox</h3>
+            <p>The form posts to Formspree. The social row links LinkedIn, GitHub, and a Gmail compose URL for <code>sdrh.bn@gmail.com</code>. The fixed Access Point link goes to <code>https://linktr.ee/siddharthbn</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Certificates and write-ups</h3>
+            <p>Certification cards call <code>openCertificate</code> with Google Drive URLs. The blogs in <code>#blogs</code> expand in place. One extra card, about Parkit, stays hidden until Show More.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="run" aria-labelledby="run-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="run-heading">Run it locally</h2>
+        </div>
+        <div class="prose">
+          <h3>Prerequisites</h3>
+          <ul class="plain-list">
+            <li>Git, to clone the repository.</li>
+            <li>A current browser. The page is static HTML, CSS, and one script block at the bottom of <code>index.html</code>.</li>
+            <li>Network access if you want the typed line and the web fonts. Typed.js 2.0.12 loads from jsDelivr. The font stylesheet loads from Google Fonts. The rest of the page is local files.</li>
+          </ul>
+          <p>There is no <code>package.json</code>, <code>requirements.txt</code>, Dockerfile, or task runner in the repo. Nothing to install.</p>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Clone</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-clone" aria-label="Copy clone commands">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-clone">git clone https://github.com/Siddhubn/portfolio.git
+cd portfolio</code></pre>
+        </div>
+        <p>Then open <code>index.html</code> in a browser. <code>hosad-css.css</code>, <code>imgs/</code>, <code>music/</code>, and <code>resume/</code> are referenced with relative paths, so they resolve next to that file.</p>
+        <p>The Pages copy is the same tree under <code>docs/app/</code>. Open <code>docs/app/index.html</code> the same way. This showcase is <code>docs/index.html</code>, and its Live Preview link is <code>app/</code>.</p>
+
+        <h3>Environment variables</h3>
+        <p>None. The page does not load a <code>.env</code> file, and the script does not read environment variables. The Formspree URL is written in the form's <code>action</code> attribute.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="stack-heading">Tech stack</h2>
+        </div>
+        <ul class="stack">
+          <li>
+            <strong>HTML</strong>
+            <p>One <code>index.html</code>. Sections use ids such as <code>gallery</code>, <code>skills</code>, <code>projects</code>, <code>about</code>, <code>certifications</code>, <code>blogs</code>, and <code>contact</code>. The script is inline at the end of the body.</p>
+          </li>
+          <li>
+            <strong>CSS</strong>
+            <p><code>hosad-css.css</code> sets the colors in <code>:root</code>. <code>.light-mode</code> swaps them. The header uses <code>backdrop-filter</code>. <code>body</code> sets <code>cursor: none</code> and disables text selection.</p>
+          </li>
+          <li>
+            <strong>JavaScript</strong>
+            <p>Slideshow, terminal, theme toggle, an intersection observer that adds <code>section-visible</code>, the fact button, and the rotating contact suggestion. Right-click is cancelled, and several Ctrl shortcuts are blocked in a <code>keydown</code> listener.</p>
+          </li>
+          <li>
+            <strong>Typed.js 2.0.12</strong>
+            <p>Loaded from <code>https://cdn.jsdelivr.net/npm/typed.js@2.0.12</code>. <code>new Typed("#typed", …)</code> loops the strings in the hero.</p>
+          </li>
+          <li>
+            <strong>Google Fonts</strong>
+            <p>The stylesheet link requests Caveat, Chakra Petch, Cinzel, Cormorant, Graduate, Jost, Lexend Deca, Moon Dance, and Oswald. The logo uses Graduate. <code>body</code> and <code>.link-beacon</code> name Poppins, which that link does not request.</p>
+          </li>
+          <li>
+            <strong>Formspree</strong>
+            <p>The contact form posts to <code>https://formspree.io/f/mkgjvvog</code>. There is no local handler for the submit.</p>
+          </li>
+          <li>
+            <strong>Audio files</strong>
+            <p><code>music/button.mp3</code> plays on each <code>button</code> click. <code>music/background.mp3</code> loops while the header music button is on.</p>
+          </li>
+          <li>
+            <strong>Favicon</strong>
+            <p>The portfolio page uses <code>imgs/avatar.png</code>. This showcase uses the shared <code>favicon.svg</code>.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="future" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="future-heading">Future scope</h2>
+        </div>
+        <div class="prose">
+          <p>These are the next steps already visible in the files, not a new feature list.</p>
+        </div>
+        <ol class="steps">
+          <li>Replace the two placeholder certificate links. IBM Python for Data Science opens <code>https://drive.google.com/sample-certificate-2</code>. Power BI Advanced opens <code>https://drive.google.com/sample-certificate-4</code>. The other cards use Drive file URLs.</li>
+          <li>Give the gallery one dot per slide, or stop indexing dots that are not there. The markup has 31 <code>.slide</code> elements and 3 <code>.dot</code> buttons. <code>showSlides</code> calls <code>dots[slideIndex - 1].classList.add("active")</code>. On the fourth tick that dot is missing, the call throws, and the timer stops.</li>
+          <li>Request Poppins in the Google Fonts link, or change <code>body</code> and <code>.link-beacon</code> to a family that link already loads.</li>
+          <li>Decide what to do with the resume files that the page never links: <code>resume/nan_resume_1__compact_.pdf</code>, <code>resume/nan_resume_3_compact_.pdf</code>, and <code>Resume 4.pdf</code> at the repo root. The button only uses <code>resume/nan_resume_2__compact_.pdf</code>.</li>
+          <li>Use or remove <code>imgs/instagram.png</code>, <code>imgs/whatsapp.png</code>, and <code>imgs/my_photo.png</code>. <code>index.html</code> and <code>hosad-css.css</code> do not reference them. The profile image is <code>imgs/passport size photo.jpg</code>, and the favicon is <code>imgs/avatar.png</code>.</li>
+          <li>The Traffic Accident Analysis card opens <code>https://github.com/Siddhubn/Titanic-Dataset-Analysis</code>. The heading and the URL do not name the same project.</li>
+          <li>Two Beyond Code cards, Writing &amp; Rap and Cinematography, are commented out in <code>index.html</code>. The visible cards are the ones left in the markup.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by <a href="https://github.com/Siddhubn">Siddharth B N</a></p>
+    </div>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+      <path d="M16 8V5H4v12h3" fill="none" stroke="currentColor" stroke-width="1.75"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+  <script src="script.js"></script>
+</body>
+</html>
